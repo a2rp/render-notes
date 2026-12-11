@@ -67,7 +67,7 @@ Always verify current product docs, supported plan, and price before choosing.
 - Rehearse a rollback decision and a database restore in a safe environment.
 - Finish both capstones and publish your own runbook.
 
-## Final self-check (answers included)
+## Exercises: final self-check (answers included)
 
 1. Where do runtime secrets belong? **Answer:** securely in service/environment settings or a supported secrets manager, not in Git or frontend assets.
 2. Which URL should a same-region Render API use for Postgres? **Answer:** the internal URL.
@@ -75,6 +75,14 @@ Always verify current product docs, supported plan, and price before choosing.
 4. What is the key disk trade-off? **Answer:** only mounted-path data persists; attached disks are single-instance and disable zero-downtime deploys.
 5. What should a failed deploy investigation start with? **Answer:** the specific deploy logs, first causal error, and affected time window.
 6. What is the safest way to learn a destructive operation? **Answer:** rehearse on disposable/test data, verify a backup, and document recovery first.
+
+## Key takeaways
+
+- Match each workload to the right Render service and storage type.
+- Keep secrets out of source control and browser-delivered assets.
+- Use health checks, logs, metrics, and deploy history together to operate services.
+- Verify current Render documentation for changing limits, plans, and features.
+- Practice deployments, rollbacks, and restores before relying on them in production.
 
 ## Final challenge: deploy and teach
 
@@ -91,4 +99,3 @@ Render evolves. For plan requirements, compute prices, runtime versions, CLI syn
 ## Completion
 
 You have finished the Render notes learning path when you can deploy a service, explain its configuration, inspect a failure, and recover without guessing. Keep experimenting in small projects and update these notes as you learn.
-
