@@ -115,6 +115,13 @@ Implement `DELETE /api/notes/:id`. **One possible outline:** validate that ID is
 - [ ] README documents local setup and Render configuration.
 - [ ] Main user journey works over HTTPS.
 
+## Key takeaways
+
+- Keep browser assets separate from server-side credentials.
+- Use Postgres as the source of truth and parameterized queries for user input.
+- Put frontend and API in the correct Render service types and connect them over HTTPS.
+- Validate the full user journey after deployment, not only the health endpoint.
+
 ## Further reading
 
 - [Render: First Deploy](https://render.com/docs/your-first-deploy)
@@ -123,4 +130,3 @@ Implement `DELETE /api/notes/:id`. **One possible outline:** validate that ID is
 - [Render: Health Checks](https://render.com/docs/health-checks)
 
 **Next:** [Capstone: Operations, Monitoring, and Costs](037-capstone-operations-monitoring-and-costs.md).
-
